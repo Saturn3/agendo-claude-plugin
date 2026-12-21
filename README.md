@@ -1,6 +1,10 @@
+<p align="center"><img src="assets/icon.png" alt="Agendo" width="160"></p>
+
 # Agendo plugin for Claude
 
-This repository is the Agendo plugin for Claude: `.claude-plugin/plugin.json` is the manifest and `.mcp.json` holds the server address. It contains no code: all tools run on the Agendo server.
+Privacy policy: [agendoapp.it/privacy](https://agendoapp.it/privacy)
+
+This repository is the Agendo plugin for Claude: `.claude-plugin/plugin.json` is the manifest and `.mcp.json` holds the server address and `assets/icon.png` is the plugin icon. It contains no code: all tools run on the Agendo server.
 
 Agendo (https://agendoapp.it) is an online booking platform for Italian professionals such as psychologists, physiotherapists, nutritionists, coaches and consultants. This plugin connects Claude to the Agendo MCP server at `https://agendoapp.it/mcp`.
 
@@ -46,7 +50,7 @@ No tool sends SMS, publishes social posts, charges or refunds payments, or chang
 
 ## Privacy
 
-Before booking, Claude must show the professional's privacy notice and get your explicit acceptance. Bookings for minors are possible only from the web page. With a token, the client data Claude reads is passed to Anthropic. Agendo privacy policy: https://agendoapp.it/privacy. Terms: https://agendoapp.it/termini.
+Before booking, Claude must show the professional's privacy notice and get your explicit acceptance. Bookings for minors are possible only from the web page. With a token, the client data Claude reads is passed to Anthropic. Agendo privacy policy: [agendoapp.it/privacy](https://agendoapp.it/privacy). Terms: https://agendoapp.it/termini.
 
 ## Support
 
