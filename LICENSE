@@ -1,9 +1,8 @@
 Copyright (c) 2026 Acidsoft srl (www.acidsoft.net). Tutti i diritti riservati.
 
-Questo repository contiene il manifesto e la configurazione del plugin di Agendo
-per Claude. È consentito scaricarlo e installarlo per collegare Claude al server
-MCP di Agendo (https://agendoapp.it/mcp). Non è consentito ridistribuirlo
-modificato o usare il nome e il marchio Agendo per altri prodotti.
+Questo è il plugin di Agendo per Claude. È consentito usarlo per collegare
+Claude al server MCP di Agendo (https://agendoapp.it/mcp). Non è consentito
+ridistribuirlo modificato o usare il nome e il marchio Agendo per altri prodotti.
 
 L'uso del servizio Agendo è regolato dai termini: https://agendoapp.it/termini
 Privacy: https://agendoapp.it/privacy
